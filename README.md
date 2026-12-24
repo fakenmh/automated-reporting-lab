@@ -70,7 +70,7 @@ test/report.test.js       # testes automatizados
 
 12 testes locais passaram, com cobertura de fronteiras UTC/fuso local, transição de ano, timestamps explícitos, consolidação e ordenação, reprocessamento, status e etapas, falhas da fonte/planilha/notificação, recuperação após falha de resposta e janela vazia.
 
-A CI está configurada, mas não foi executada na plataforma GitHub.
+A execução de CI no [GitHub Actions](https://github.com/fakenmh/automated-reporting-lab/actions/runs/51500098175) foi concluída com sucesso.
 
 ## Limitações e evolução
 
