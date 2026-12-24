@@ -1,0 +1,9 @@
+{
+  "name": "automated-reporting-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Laboratorio offline de relatorios diarios com fonte, planilha e notificacao simuladas",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/demo.js", "test": "node --test" }
+}

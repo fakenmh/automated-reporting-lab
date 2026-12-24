@@ -1,0 +1,7 @@
+[
+  {"id":"demo-001","updatedAt":"2026-09-10T03:00:00Z","status":"open","stage":"entrada"},
+  {"id":"demo-001","updatedAt":"2026-09-10T15:10:00Z","status":"completed","stage":"conclusao"},
+  {"id":"demo-002","updatedAt":"2026-09-10T23:50:00-03:00","status":"failed","stage":"proposta"},
+  {"id":"demo-003","updatedAt":"2026-09-11T02:59:59Z","status":"open","stage":"triagem"},
+  {"id":"outside","updatedAt":"2026-09-11T03:00:00Z","status":"open","stage":"entrada"}
+]
